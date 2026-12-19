@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weiran Zhao — Academic Homepage</title>
+  <meta name="description" content="Academic homepage of Weiran Zhao, Center for Mathematical Sciences, Huazhong University of Science and Technology." />
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --text: #1a202c;
+      --muted: #4a5568;
+      --accent: #1d4ed8;
+      --border: #e2e8f0;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 40px 20px 64px;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 40px 44px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: #0f172a;
+    }
+    .affiliation {
+      margin: 0 0 16px;
+      font-size: 1.05rem;
+      color: var(--muted);
+    }
+    .contact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.96rem;
+    }
+    .contact-label {
+      display: inline-block;
+      min-width: 68px;
+      font-weight: 600;
+      color: #334155;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    section {
+      margin-bottom: 28px;
+    }
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.18rem;
+      font-weight: 600;
+      color: #0f172a;
+      border-left: 3px solid var(--accent);
+      padding-left: 10px;
+    }
+    .interests {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .interests li {
+      margin-bottom: 6px;
+    }
+    .timeline {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 165px 1fr;
+      gap: 14px;
+      align-items: baseline;
+    }
+    .timeline-date {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .timeline-role {
+      font-weight: 600;
+      color: #0f172a;
+    }
+    .timeline-org {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: #64748b;
+      text-align: right;
+    }
+    @media (max-width: 640px) {
+      main {
+        padding: 26px 20px;
+      }
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Weiran Zhao</h1>
+      <p class="affiliation">
+        Center for Mathematical Sciences, Huazhong University of Science and Technology (HUST), Wuhan, China
+      </p>
+      <ul class="contact-list">
+        <li>
+          <span class="contact-label">Email:</span>
+          <a href="mailto:weiran.zhao.271@gmail.com">weiran.zhao.271@gmail.com</a>
+        </li>
+        <li>
+          <span class="contact-label">ORCID:</span>
+          <a href="https://orcid.org/0009-0000-6362-3238" target="_blank" rel="noopener noreferrer">https://orcid.org/0009-0000-6362-3238</a>
+        </li>
+      </ul>
+    </header>
+
+    <section aria-labelledby="interests-heading">
+      <h2 id="interests-heading">Research Interests</h2>
+      <ul class="interests">
+        <li>Quantitative &amp; Mathematical Finance</li>
+        <li>Stochastic Control, Numerical PDEs &amp; Free-Boundary Problems</li>
+        <li>Machine Learning &amp; Data Mining</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="history-heading">
+      <h2 id="history-heading">Academic &amp; Career History</h2>
+      <ul class="timeline">
+        <li class="timeline-item">
+          <span class="timeline-date">Sep 2026 &ndash; Present</span>
+          <div>
+            <div class="timeline-role">Center for Mathematical Sciences</div>
+            <div class="timeline-org">Huazhong University of Science and Technology (HUST), Wuhan, China</div>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-date">Jul 2024 &ndash; Jan 2026</span>
+          <div>
+            <div class="timeline-role">Master of Mathematical Science (Advanced)</div>
+            <div class="timeline-org">Australian National University (ANU), Canberra, Australia</div>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-date">Jul 2023 &ndash; Jul 2024</span>
+          <div>
+            <div class="timeline-role">Bachelor of Science</div>
+            <div class="timeline-org">Australian National University (ANU), Canberra, Australia</div>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-date">Sep 2020 &ndash; Jun 2023</span>
+          <div>
+            <div class="timeline-role">Bachelor of Science, SDU-ANU Joint Science College</div>
+            <div class="timeline-org">Shandong University (SDU), China</div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      Last updated: December 2026
+    </footer>
+  </main>
+</body>
+</html>
